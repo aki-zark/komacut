@@ -155,7 +155,7 @@ label{display:flex;align-items:center;gap:8px;justify-content:space-between;marg
 
 <script>
 /* ★公開用スイッチ：false にすると「UI設定」と「細Cut UI」が隠れて、ダサいUIだけで動く（変更はこの1行だけ） */
-const HOSOCUT_ENABLED=true;
+const HOSOCUT_ENABLED=false;
 const $=id=>document.getElementById(id), v=$('v'), im=$('im');
 let items=[], curItem=null, ui=false, fa=null, imgT=null, busy=false, drag=false;
 const fmt=s=>{s=Math.max(0,s||0);return Math.floor(s/60)+':'+(s%60).toFixed(2).padStart(5,'0')};
